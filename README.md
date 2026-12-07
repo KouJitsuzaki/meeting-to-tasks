@@ -15,7 +15,7 @@
 Claude に、このリポジトリのリンクを貼って、こう言うだけです。
 
 ```
-https://github.com/<このリポジトリ> をセットアップして
+https://github.com/KouJitsuzaki/meeting-to-tasks をセットアップして
 ```
 
 Claude が [`SETUP.md`](SETUP.md) を読み、次をやります（途中で聞かれるのは「あなたの名前」と「よく出るプロジェクト名」くらいです）。

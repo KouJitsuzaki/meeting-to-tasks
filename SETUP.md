@@ -14,7 +14,7 @@
 ## 1. リポジトリを取ってきて、スキルを入れる
 
 ```bash
-git clone https://github.com/<owner>/meeting-to-tasks.git ~/.claude/meeting-to-tasks-src
+git clone https://github.com/KouJitsuzaki/meeting-to-tasks.git ~/.claude/meeting-to-tasks-src
 mkdir -p ~/.claude/skills
 cp -r ~/.claude/meeting-to-tasks-src/skills/meeting-to-tasks ~/.claude/skills/
 ```
