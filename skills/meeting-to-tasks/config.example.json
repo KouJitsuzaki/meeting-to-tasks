@@ -1,0 +1,11 @@
+{
+  "owner_name": "（あなたの呼び名）",
+  "timezone": "Asia/Tokyo",
+  "spreadsheet_id": "（タスク表のURLの /d/ と /edit の間）",
+  "minutes_folder_id": "",
+  "projects": ["採用", "営業", "社内の仕組み", "その他"],
+  "goals": ["（今追っているゴールを1〜5個）"],
+  "people": ["（よく一緒に仕事をする人の名前）"],
+  "webhook_url": "",
+  "webhook_token": ""
+}
